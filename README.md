@@ -1,0 +1,37 @@
+# My best guess as to what OpenAI did
+
+**Turaq Rayn-McLean, October 30, 2026 (version 1.1)**
+
+On October 26, 2026 OpenAI announced a rigorous existence proof for four-dimensional Yang-Mills theory, QCD and "a unified completion of the Standard Model." The proof has not been released. This repository is my best guess at how it works, built only from public statements, public papers and my own calculations.
+
+- **Read it:** [best-guess-openai-method_v1.1_10-30-2026.md](best-guess-openai-method_v1.1_10-30-2026.md) (PDF in the same folder)
+- **Check it:** the numbers in the piece are recomputed by the scripts in [`checks/`](checks/). Standard library Python only:
+
+```
+cd checks
+python3 running_coupling.py
+python3 formula_checks.py
+python3 hmn_constant_check.py
+```
+
+## What this is and is not
+
+It is a reconstruction. I have not seen OpenAI's proof or anything that is not public, and nobody at OpenAI or on the review committee gave me anything. When the proof comes out I will say plainly where I was right and where I was wrong, in this repository.
+
+The short version: a Balaban-type lattice renormalization group run from tiny lattice spacing to a fixed physical scale, with the limits taken through uniform bounds, and the mass gap left open (the review committee says so too). OpenAI's public two-dimensional mass-gap papers suggest the missing 4D piece is an all-coupling "stiffness" estimate, not the renormalization group.
+
+## Help wanted
+
+If you know this area, please open an issue or a pull request:
+
+- corrections to anything stated as fact
+- predictions to add to the confirm/refute list
+- pointers to anyone else who has written down a guess at OpenAI's method (I searched GitHub, Hacker News, Zenodo and the open web on October 30, 2026 and found none)
+
+## How this was made
+
+The research, checks and drafting were done with Claude (Anthropic) working as my research assistant: literature reading, the step-by-step derivations, the numerical checks and the writing of drafts, under my direction and review. The judgments and the final text are mine.
+
+## License
+
+Text and code: [CC BY 4.0](LICENSE). Cite with the Zenodo DOI once it is minted (see CITATION.cff).
