@@ -68,6 +68,8 @@ The committee writes that Balaban's ideas enabled OpenAI "to follow the theory a
 
 I put forth the conjecture that this is not a technical habit but a necessity. There is no way to truly represent infinity. "Infinite volume" is always a finite map standing in for it. On this reading OpenAI did not reach infinity, because they could not; no one can. What they built, if the committee is right, is a finite map that can be applied to, at best, all conceivable sizes. That is not infinite. Infinite is not a set that can be held in a structure, by definition. However far the map reaches, what it holds is a size someone can name, and infinity is not one of those.
 
+The standard objection is the axiom of infinity: modern set theory declares that there is a set containing 0 and, with every number, the next one. That set has a first element and no last one. I say this objection is wrong, and I would ask a simple question. If it is infinite, how can it be a range? Those are two different things. What is the start of this set? What is the end of this set? Not a concept: what is the number? There is none. The axiom does not build the set. It names the missing end and calls the result a set. Something with no end number is not a range, and what is not a range cannot be held in a structure.
+
 I have not seen their proof. If it contains a step that works on the infinite object directly, rather than a uniform statement over finite ones, this conjecture is refuted for their proof, and I will say so.
 
 ## Why I think so
