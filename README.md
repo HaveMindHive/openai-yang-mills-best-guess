@@ -1,12 +1,12 @@
 # My best guess as to what OpenAI did
 
-**Turaq Rayn-McLean, October 31, 2026 (version 1.2)**
+**Turaq Rayn-McLean, October 31, 2026 (version 1.3)**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23827505.svg)](https://doi.org/10.5281/zenodo.23827505)
 
 On October 26, 2026 OpenAI announced a rigorous existence proof for four-dimensional Yang-Mills theory, QCD and "a unified completion of the Standard Model." The proof has not been released. This repository is my best guess at how it works, built only from public statements, public papers and my own calculations.
 
-- **Read it:** [best-guess-openai-method_v1.2_10-31-2026.md](best-guess-openai-method_v1.2_10-31-2026.md) (PDF in the same folder; version 1.1 is kept alongside)
+- **Read it:** [best-guess-openai-method_v1.3_10-31-2026.md](best-guess-openai-method_v1.3_10-31-2026.md) (PDF in the same folder; earlier versions are kept alongside)
 - **Check it:** the numbers in the piece are recomputed by the scripts in [`checks/`](checks/). Standard library Python only:
 
 ```
@@ -21,6 +21,12 @@ python3 hmn_constant_check.py
 It is a reconstruction. I have not seen OpenAI's proof or anything that is not public, and nobody at OpenAI or on the review committee gave me anything. When the proof comes out I will say plainly where I was right and where I was wrong, in this repository.
 
 The short version: a Balaban-type lattice renormalization group run from tiny lattice spacing to a fixed physical scale, with the limits taken through uniform bounds, and the mass gap left open (the review committee says so too). OpenAI's public two-dimensional mass-gap papers suggest the missing 4D piece is an all-coupling "stiffness" estimate, not the renormalization group.
+
+## New in version 1.3
+
+- The infinity conjecture is sharpened: a finite map that can be applied to all conceivable sizes is a rule that can always be applied again, not infinity. I take the side of potential infinity and reject the axiom of infinity, which is an assumption, not a result.
+- Space is not number theory. A mathematical infinite-volume limit is a statement about finite maps, not physical infinite space.
+- My reading of why the mass gap did not follow: it is a statement about the longest distances, exactly where the finite map stands in for infinite space.
 
 ## New in version 1.2
 
@@ -41,4 +47,4 @@ The research, checks and drafting were done with Claude (Anthropic) working as m
 
 ## License
 
-Text and code: [CC BY 4.0](LICENSE). Cite as: Rayn-McLean, T. (2026). *My best guess as to what OpenAI did* (v1.2). Zenodo. https://doi.org/10.5281/zenodo.23827505
+Text and code: [CC BY 4.0](LICENSE). Cite as: Rayn-McLean, T. (2026). *My best guess as to what OpenAI did* (v1.3). Zenodo. https://doi.org/10.5281/zenodo.23827505
