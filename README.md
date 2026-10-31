@@ -1,12 +1,12 @@
 # My best guess as to what OpenAI did
 
-**Turaq Rayn-McLean, October 30, 2026 (version 1.1)**
+**Turaq Rayn-McLean, October 31, 2026 (version 1.2)**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23809904.svg)](https://doi.org/10.5281/zenodo.23809904)
 
 On October 26, 2026 OpenAI announced a rigorous existence proof for four-dimensional Yang-Mills theory, QCD and "a unified completion of the Standard Model." The proof has not been released. This repository is my best guess at how it works, built only from public statements, public papers and my own calculations.
 
-- **Read it:** [best-guess-openai-method_v1.1_10-30-2026.md](best-guess-openai-method_v1.1_10-30-2026.md) (PDF in the same folder)
+- **Read it:** [best-guess-openai-method_v1.2_10-31-2026.md](best-guess-openai-method_v1.2_10-31-2026.md) (PDF in the same folder; version 1.1 is kept alongside)
 - **Check it:** the numbers in the piece are recomputed by the scripts in [`checks/`](checks/). Standard library Python only:
 
 ```
@@ -22,6 +22,11 @@ It is a reconstruction. I have not seen OpenAI's proof or anything that is not p
 
 The short version: a Balaban-type lattice renormalization group run from tiny lattice spacing to a fixed physical scale, with the limits taken through uniform bounds, and the mass gap left open (the review committee says so too). OpenAI's public two-dimensional mass-gap papers suggest the missing 4D piece is an all-coupling "stiffness" estimate, not the renormalization group.
 
+## New in version 1.2
+
+- My conjecture on "infinite distances": an infinite-volume limit is a statement about every finite box, uniformly. There is no way to truly represent infinity, so what is called infinite volume is a finite map standing in for it. A refute test is on the list.
+- An addendum that takes the standard reading on its own terms and makes the corrections it calls for, against the review committee's statement.
+
 ## Help wanted
 
 If you know this area, please open an issue or a pull request:
@@ -36,4 +41,4 @@ The research, checks and drafting were done with Claude (Anthropic) working as m
 
 ## License
 
-Text and code: [CC BY 4.0](LICENSE). Cite as: Rayn-McLean, T. (2026). *My best guess as to what OpenAI did* (v1.1). Zenodo. https://doi.org/10.5281/zenodo.23809904
+Text and code: [CC BY 4.0](LICENSE). Cite as: Rayn-McLean, T. (2026). *My best guess as to what OpenAI did* (v1.2). Zenodo. https://doi.org/10.5281/zenodo.23809904

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this, please cite it."
 title: "My best guess as to what OpenAI did: a reconstruction of the method behind OpenAI's Yang-Mills existence proof"
-version: "1.1"
-date-released: "2026-10-30"
+version: "1.2"
+date-released: "2026-10-31"
 authors:
   - family-names: "Rayn-McLean"
     given-names: "Turaq"
