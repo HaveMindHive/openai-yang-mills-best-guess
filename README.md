@@ -2,7 +2,7 @@
 
 **Turaq Rayn-McLean, October 31, 2026 (version 1.2)**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23809904.svg)](https://doi.org/10.5281/zenodo.23809904)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23827505.svg)](https://doi.org/10.5281/zenodo.23827505)
 
 On October 26, 2026 OpenAI announced a rigorous existence proof for four-dimensional Yang-Mills theory, QCD and "a unified completion of the Standard Model." The proof has not been released. This repository is my best guess at how it works, built only from public statements, public papers and my own calculations.
 
@@ -41,4 +41,4 @@ The research, checks and drafting were done with Claude (Anthropic) working as m
 
 ## License
 
-Text and code: [CC BY 4.0](LICENSE). Cite as: Rayn-McLean, T. (2026). *My best guess as to what OpenAI did* (v1.2). Zenodo. https://doi.org/10.5281/zenodo.23809904
+Text and code: [CC BY 4.0](LICENSE). Cite as: Rayn-McLean, T. (2026). *My best guess as to what OpenAI did* (v1.2). Zenodo. https://doi.org/10.5281/zenodo.23827505
