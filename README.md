@@ -24,7 +24,7 @@ The short version: a Balaban-type lattice renormalization group run from tiny la
 
 ## New in version 1.3
 
-- The infinity conjecture is sharpened: a finite map that can be applied to all conceivable sizes is a rule that can always be applied again, not infinity. I take the side of potential infinity and reject the axiom of infinity, which is an assumption, not a result.
+- The infinity conjecture is sharpened: a finite map that applies at every conceivable size is a rule that can always be applied again, not an actual infinity. The position taken is that of potential infinity; the axiom of infinity is treated as an assumption, not a result.
 - Space is not number theory. A mathematical infinite-volume limit is a statement about finite maps, not physical infinite space.
 - My reading of why the mass gap did not follow: it is a statement about the longest distances, exactly where the finite map stands in for infinite space.
 
