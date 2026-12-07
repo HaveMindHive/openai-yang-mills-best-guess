@@ -1,3 +1,5 @@
+> **This repository has moved.** It now lives at [HaveMindHive/perception-inversion/openai-yang-mills-best-guess](https://github.com/HaveMindHive/perception-inversion/tree/main/openai-yang-mills-best-guess), with its full history. This copy is archived and read-only.
+
 # My best guess as to what OpenAI did
 
 **Turaq Rayn-McLean, October 31, 2026 (version 1.3)**
